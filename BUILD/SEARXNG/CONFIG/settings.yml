@@ -1,0 +1,14 @@
+use_default_settings: true
+
+general:
+  instance_name: "4nR SURVEYOR Search"
+
+search:
+  formats:
+    - html
+    - json
+
+server:
+  secret_key: "7246cd5cea42de7cf3d3857b3b9daacd900f35a7f11b03ad9adfba760d0f476c"
+  limiter: false
+  public_instance: false
